@@ -21,7 +21,7 @@ A cross-platform command-line tool for 3D Gaussian Splatting, focusing on format
 - [x] Supports data transformation (Rotation, Scale, Translation)
 - [x] Supports merging multiple model files into one
 - [x] Supports generating LOD (lod-meta.json) format
-- [x] Supports automatically generating hierarchical data and creating LOD (lod-meta.json) format.  (v4.8.0+ 🌟)
+- [x] Supports automatically generating hierarchical data and creating LOD (lod-meta.json) format. 
 
 <br>
 
@@ -36,7 +36,7 @@ A cross-platform command-line tool for 3D Gaussian Splatting, focusing on format
 | `.ksplat`         | &#9745;               |                      | [Link](https://github.com/mkkellogg/GaussianSplats3D)                                 |
 | `.sog`            | &#9745;               | &#9745;              | [Link](https://developer.playcanvas.com/user-manual/gaussian-splatting/formats/sog/)  |
 | `lod-meta.json`   | &#9745;               | &#9745;              | [Link](https://developer.playcanvas.com/user-manual/gaussian-splatting/formats/streamed-sog/)  |
-| `.glb`            | &#9745; v4.7.1+ 🌟    | &#9745; v4.7.0+ 🌟   | [Link1](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting)  [Link2](https://github.com/KhronosGroup/glTF/pull/2531)  |
+| `.glb`            | &#9745;               | &#9745;              | [Link1](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting)  [Link2](https://github.com/KhronosGroup/glTF/pull/2531)  |
 
 
 <br>
