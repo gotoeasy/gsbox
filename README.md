@@ -85,7 +85,7 @@ Options:
   k2p, ksplat2ply                    convert ksplat to ply
   k2s, ksplat2splat                  convert ksplat to splat
   k2x, ksplat2spx                    convert ksplat to spx
-  k2z, ksplat2spx                    convert ksplat to spz
+  k2z, ksplat2spz                    convert ksplat to spz
   k2g, ksplat2sog                    convert ksplat to sog
   ksplat2glb                         convert ksplat to glb (3DGS)
   g2p, sog2ply                       convert sog to ply
