@@ -1,0 +1,28 @@
+# gsbox
+
+> 3D Gaussian Splatting 格式转换、检查、变换与合并 CLI。Go 编写，**单个静态二进制、零依赖、跨平台**，下载即可运行，无需安装 Go 或任何运行时。支持 PLY / SPLAT / KSPLAT / SPX / SPZ / SOG / GLB，并可从 HTTP(S) URL 直接读取输入。
+
+## 先读什么
+- 首次使用、需要获取可执行文件 → [快速开始](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/quickstart.md)
+- 不确定用哪条命令 → [命令路由表](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/commands.md)
+- 不确定某格式能不能读写 → [格式读写矩阵](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/formats.md)
+- 准备执行转换/合并 → 先读 [执行边界与禁止操作](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/limits.md)
+
+## 能力分片
+- [快速开始：单二进制、零依赖、下载即运行](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/quickstart.md)
+- [命令路由表：按输入格式 → 输出格式索引](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/commands.md)
+- [格式读写矩阵：读写不对称与版本要求](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/formats.md)
+- [非转换命令：info / join / cut / autocut / ps](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/non-convert.md)
+- [变换选项：旋转、缩放、平移、顺序](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/transform.md)
+- [URL 输入：直接从 HTTP(S) 读取](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/url-input.md)
+- [LOD 工作流：cut / autocut 最小可用流程](https://raw.githubusercontent.com/gotoeasy/gsbox/main/docs/lod.md)
+
+## 红线
+- ❌ `.compressed.ply` 和 `.ksplat` 只读，不可作为输出。
+- ❌ 不带 `KHR_gaussian_splatting` 扩展的 `.glb` 不能用于转换。
+- ⚠️ 变换与合并不可逆；操作前建议备份原始文件。
+- ⚠ 转换的输出文件会静默覆盖已存在文件，操作前应确认预期。
+
+## 参考
+- 仓库：https://github.com/gotoeasy/gsbox
+- Releases（预编译二进制）：https://github.com/gotoeasy/gsbox/releases
