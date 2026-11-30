@@ -41,8 +41,9 @@ A cross-platform command-line tool for 3D Gaussian Splatting, focusing on format
 
 <br>
 
-#### Docs(By Zread AI)
-- https://zread.ai/gotoeasy/gsbox
+#### Docs
+- [Docs(By Zread AI)](https://zread.ai/gotoeasy/gsbox)
+- [llms.txt](https://raw.githubusercontent.com/gotoeasy/gsbox/refs/heads/main/llms.txt)
 
 
 <br>
@@ -127,6 +128,7 @@ Options:
   -ki, --kmeans-iterations <num>     specify the kmeans iterations (5~50), default is set by quality level
   -kn, --kmeans-nearest-nodes <num>  specify the kmeans nearest nodes (10~200), default is set by quality level
   -l,  --lod <num>                   specify the LOD level of the input file
+  -ll, --lod-levels <num>            specify the LOD levels(3~7) for autocut, default is 5")
   -cs, --cut-size <num>              specify the cut size(1000~100000) of each node, default is 30000
   -of, --output-format <string>      specify the output format(sog|meta.json) for LOD, default is sog
   -e,  --environment <file>          specify the environment file for LOD
